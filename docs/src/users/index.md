@@ -38,4 +38,14 @@ Your guide to using the Kartoza GeoSpatialHosting (GSH) platform. From learning 
   </div>
 </div>
 
+<div class="card">
+  <div class="card-header">🔑 Passkeys</div>
+  <div class="card-body">
+    Sign in without a password. Add a passkey, turn on passkey sign-in, and recover a lost passkey by email.
+  </div>
+  <div class="card-footer">
+    <a href="login/passkey/">Go to Passkeys Guide →</a>
+  </div>
+</div>
+
 <br>
