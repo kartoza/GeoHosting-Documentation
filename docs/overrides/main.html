@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <script>
+    // A page opened inside an iframe, such as the GeoHosting announcement
+    // popup, shows only its content. This runs in the head, before the
+    // page draws, so the header and sidebars never flash in the frame.
+    (function () {
+      var embedded;
+      try {
+        embedded = window.self !== window.top;
+      } catch (error) {
+        // A frame on another site may not read window.top.
+        embedded = true;
+      }
+      if (!embedded) {
+        return;
+      }
+      document.documentElement.classList.add("is-embedded");
+      // Links open in a new tab, so the reader never browses the whole
+      // documentation site inside the small frame.
+      document.addEventListener("click", function (event) {
+        var link = event.target.closest && event.target.closest("a[href]");
+        if (!link || link.getAttribute("href").charAt(0) === "#") {
+          return;
+        }
+        link.target = "_blank";
+        link.rel = "noopener";
+      }, true);
+    })();
+  </script>
+  <link rel="stylesheet" href="{{ 'css/embedded.css' | url }}">
+{% endblock %}

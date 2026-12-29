@@ -1,6 +1,8 @@
 # Configuration
 theme:
   name: material
+  # Template overrides, such as the iframe view in overrides/main.html.
+  custom_dir: overrides
   language: en
   direction: ltr
   logo: img/gsh_logo.svg
@@ -96,4 +98,6 @@ plugins:
 hooks:
   - ./uuid_redirects_hook.py
   - ./python_manual_hook.py
+  # Leaves pages with `draft: true` in their front matter out of the site.
+  - ./draft_pages_hook.py
 
