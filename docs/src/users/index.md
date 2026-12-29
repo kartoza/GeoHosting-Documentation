@@ -19,6 +19,16 @@ Your guide to using the Kartoza GeoSpatialHosting (GSH) platform. From learning 
 <br>
 
 <div class="card">
+  <div class="card-header">🔐 Sign In</div>
+  <div class="card-body">
+    Sign in with your email and password, reset a forgotten password, and learn what happens when your session expires.
+  </div>
+  <div class="card-footer">
+    <a href="login/">Go to Sign In Guide →</a>
+  </div>
+</div>
+
+<div class="card">
   <div class="card-header">🌐 GSH Dashboard</div>
   <div class="card-body">
     Learn how to navigate the GeoSpatialHosting dashboard — manage your projects, monitor activity, and access platform tools from one central location.

@@ -46,6 +46,7 @@ nav:
   - Home: index.md
   - Users:
       - users/index.md
+      - Sign In: users/login/index.md
       - Dashboard: users/dashboard.md
       - Support Center: users/support_center.md
   - Video Tutorials:
