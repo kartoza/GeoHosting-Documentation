@@ -29,6 +29,16 @@ Your guide to using the Kartoza GeoSpatialHosting (GSH) platform. From learning 
 </div>
 
 <div class="card">
+  <div class="card-header">👤 Profile</div>
+  <div class="card-body">
+    Change your profile picture, name, email, billing details and password, and choose how you sign in.
+  </div>
+  <div class="card-footer">
+    <a href="profile/">Go to Profile Guide →</a>
+  </div>
+</div>
+
+<div class="card">
   <div class="card-header">🛠️ Support Center</div>
   <div class="card-body">
     Need help? Log a support ticket, track your requests, and browse solutions in our Support Center to get the assistance you need quickly.
