@@ -186,3 +186,5 @@ nav:
       #- MyCivitas:
       #    - products/mycivitas/index.md
       #    - Guide: products/mycivitas/guide.md
+  - Versions:
+      - versions/index.md
