@@ -96,4 +96,6 @@ plugins:
 hooks:
   - ./uuid_redirects_hook.py
   - ./python_manual_hook.py
+  # Leaves pages with `draft: true` in their front matter out of the site.
+  - ./draft_pages_hook.py
 
