@@ -48,6 +48,7 @@ nav:
       - users/index.md
       - Dashboard: users/dashboard.md
       - Support Center: users/support_center.md
+      - Passkeys: users/login/passkey.md
   - Video Tutorials:
       - Overview: videos/index.md
       - GeoServer Essentials: videos/geoserver_essentials.md
