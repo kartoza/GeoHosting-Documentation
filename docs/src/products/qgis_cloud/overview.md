@@ -136,12 +136,12 @@ QGIS Cloud Desktop uses usage-based billing for two components:
   <tbody>
     <tr>
       <td>Cloud Desktop host</td>
-      <td>Selected machine tier, billed hourly from its monthly rate</td>
+      <td>Selected machine tier's hourly rate, in whole hours</td>
       <td>While the desktop instance is running</td>
     </tr>
     <tr>
       <td>Persistent storage</td>
-      <td>Allocated gigabytes, billed hourly from the monthly rate</td>
+      <td>Allocated gigabytes, charged by the day from a monthly rate</td>
       <td>While the storage volume is allocated, even if the desktop is stopped</td>
     </tr>
   </tbody>
@@ -151,13 +151,13 @@ QGIS Cloud Desktop uses usage-based billing for two components:
 
 ### Host billing
 
-Host charges are based on the selected tier’s hourly rate. Each session has a minimum charge of one hour; longer sessions are charged for the actual running time. Ending a session stops the host and prevents further host charges.
+Host charges are based on the selected tier’s hourly rate. The running time of a user’s sessions on a tier is added up over the billing period, then rounded up to the next whole hour. Ending a session stops the host and prevents further host charges.
 
 <br>
 
 ### Storage billing
 
-Storage charges depend on the allocated capacity and allocation time. For example, a 10 GB volume is charged at the applicable hourly storage rate multiplied by 10. Charges continue while the volume remains allocated, regardless of whether the desktop is running.
+Storage charges depend on the allocated capacity and allocation time. For example, a 10 GB volume held for 15 days is charged 10 × 15 / 30 of the monthly rate per GB. Charges continue while the volume remains allocated, regardless of whether the desktop is running.
 
 <br>
 

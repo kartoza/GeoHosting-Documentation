@@ -131,7 +131,7 @@ You should not need to manually enter the database host, port, username, passwor
 
 <br>
 
-For more information about registering a database and granting access, see [Assign a Database](./other_tools.md).
+For more information about databases, see [PostgreSQL & PostGIS Integration](../overview.md#postgresql-postgis-integration).
 
 <br>
 
@@ -153,12 +153,12 @@ When you have finished working:
 
 Ending your session stops the cloud desktop host and prevents further host charges. Your persistent home folder remains available, but storage charges continue while the storage volume is allocated.
 
-Remember that desktop usage is billed according to the selected machine tier, with a minimum charge of one hour per session. Check the current pricing information before starting longer sessions.
+Remember that desktop usage is billed according to the selected machine tier. Your sessions on a tier are added up over the billing period, then rounded up to the next whole hour. Check the current pricing information before starting longer sessions.
 
 <br>
 
 ---
 
-**Next up:** You have now completed the basic QGIS Cloud Desktop workflow. Next, we'll show you how to assign a database.
+**Next up:** You have now completed the basic QGIS Cloud Desktop workflow.
 
 <br>
