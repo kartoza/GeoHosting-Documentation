@@ -47,6 +47,7 @@ nav:
   - Users:
       - users/index.md
       - Dashboard: users/dashboard.md
+      - Profile: users/profile.md
       - Support Center: users/support_center.md
   - Video Tutorials:
       - Overview: videos/index.md
