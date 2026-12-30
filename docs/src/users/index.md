@@ -29,6 +29,16 @@ Your guide to using the Kartoza GeoSpatialHosting (GSH) platform. From learning 
 </div>
 
 <div class="card">
+  <div class="card-header">📈 Hosted Product Details</div>
+  <div class="card-body">
+    Find your password and PostGIS connection details, and check how much CPU, memory and storage a product uses.
+  </div>
+  <div class="card-footer">
+    <a href="service_detail/">Go to Hosted Product Details Guide →</a>
+  </div>
+</div>
+
+<div class="card">
   <div class="card-header">🛠️ Support Center</div>
   <div class="card-body">
     Need help? Log a support ticket, track your requests, and browse solutions in our Support Center to get the assistance you need quickly.

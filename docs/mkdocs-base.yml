@@ -47,6 +47,7 @@ nav:
   - Users:
       - users/index.md
       - Dashboard: users/dashboard.md
+      - Hosted Product Details: users/service_detail.md
       - Support Center: users/support_center.md
   - Video Tutorials:
       - Overview: videos/index.md
