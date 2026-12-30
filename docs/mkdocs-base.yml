@@ -48,6 +48,10 @@ nav:
       - users/index.md
       - Dashboard: users/dashboard.md
       - Support Center: users/support_center.md
+      - Affiliate Programme:
+          - Overview and Applying: users/affiliate/index.md
+          - Partner Portal: users/affiliate/portal.md
+          - Trainers and Courses: users/affiliate/public_pages.md
   - Video Tutorials:
       - Overview: videos/index.md
       - GeoServer Essentials: videos/geoserver_essentials.md
