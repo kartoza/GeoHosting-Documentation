@@ -168,7 +168,8 @@ nav:
             - Creating Your Instance: products/qgis_cloud/guide/create_instance.md
             - First Log In: products/qgis_cloud/guide/first_login.md
             - Quickstart: products/qgis_cloud/guide/quickstart.md
-            # - Assign Databases: products/qgis_cloud/guide/other_tools.md
+            - Signing In: products/qgis_cloud/guide/sign_in.md
+            - Managing from the Dashboard: products/qgis_cloud/guide/manage.md
             # - Navigating the Dashboard: products/geosight/guide/dashboard.md
             # - Managing Users & Permissions: products/geosight/guide/permissions.md
             # - Glossary of Terms: products/geosight/guide/glossary.md
