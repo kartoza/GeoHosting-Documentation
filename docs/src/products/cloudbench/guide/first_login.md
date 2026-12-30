@@ -17,18 +17,16 @@ Unlike some of the other GeoSpatialHosting products, CloudBench does not require
 
 <br>
 
-## Step 1: Log In to GSH
-
-Once logged in, you will be taken to your GeoSpatialHosting dashboard.
+## Step 1: Sign In to GSH
 
 1. Open the [GeoSpatialHosting website](https://geospatialhosting.com/).
-2. Log in using your existing GSH account credentials.
+2. Click **Sign in** and use your existing GSH account.
 3. Navigate to the dashboard.
 
 <br>
 
 <div class="image-with-caption">
-  <img src="../../img/cloudbench-img-4.png" alt="Log In to GSH">
+  <img src="../../img/cloudbench-222-sign-in.png" alt="The GeoSpatialHosting Sign in window">
 </div>
 
 <br>
@@ -37,27 +35,31 @@ Once logged in, you will be taken to your GeoSpatialHosting dashboard.
 
 CloudBench uses your existing GeoSpatialHosting authentication, so you do not need to enter your login credentials again.
 
-1. Locate the <span class="ui-page-label">CloudBench</span> tab in your GSH dashboard.
+1. Find <span class="ui-page-label">CloudBench</span> in the left-hand menu of your dashboard.
 2. Select <span class="ui-generic-label">CloudBench</span> to open the application.
+
+Accounts that are billed outside GeoSpatialHosting under a service agreement do not have this menu entry.
+
+The first time, you may see **Set up your Paystack payment method to use CloudBench.** Click **Set Up Payment** and complete the steps in [Set up your payment method](./billing.md#set-up-your-payment-method).
 
 <br>
 
 <div class="image-with-caption">
-  <img src="../../img/cloudbench-img-5.png" alt="Open CloudBench">
+  <img src="../../img/cloudbench-222-sync-button.png" alt="The CloudBench entry in the dashboard menu, with the sync icon and its tooltip">
 </div>
 
 <br>
 
 ## Step 3: Accept the Disclaimer
 
-The first time you open CloudBench, you may see a disclaimer explaining its experimental status.
+When you open CloudBench, the **Welcome to Kartoza Cloud Bench** window explains its experimental status.
 
-Read through the information and select <span class="ui-generic-label">Continue</span> to proceed.
+Read through the information and select <span class="ui-generic-label">Continue</span> to proceed. The window appears each time you open CloudBench unless you tick **Do not show this again!** before continuing.
 
 <br>
 
 <div class="image-with-caption">
-  <img src="../../img/cloudbench-img-6.png" alt="Accept the Disclaimer">
+  <img src="../../img/cloudbench-222-disclaimer.png" alt="The Welcome to Kartoza Cloud Bench window with the Do not show this again checkbox and Continue button">
 </div>
 
 <div class="alert alert-note">
@@ -123,6 +125,8 @@ Expand a connection in the tree to see the available resources.
 When using CloudBench through GeoSpatialHosting, connections to your hosted instances are generally configured automatically.
 
 Before getting started, check that your expected services are visible in the connection tree. If you have additional services or external storage locations you want to use, you can add your own connections.
+
+If a hosted product is missing, [sync your hosted products to CloudBench](./sync.md).
 
 <br>
 

@@ -250,14 +250,14 @@ CloudBench supports two conversion modes for processing geospatial datasets.
     </tr>
     <tr>
       <td>On-Demand</td>
-      <td>A temporary cloud server is provisioned for each conversion job and removed once the job finishes.</td>
+      <td>Conversion jobs run on a temporary cloud server, started when a job needs one.</td>
     </tr>
   </tbody>
 </table>
 
 <br>
 
-In on-demand mode, users select an available server size and review the displayed cost before confirming the conversion. The server is deleted when the job completes or fails, preventing it from remaining active unnecessarily.
+In on-demand mode, users select an available server size and review the displayed cost before confirming the conversion. With the auto-destroy option turned on, the server is removed once the work is done. Otherwise it keeps running until you delete it on the <a href="../guide/billing/#view-and-delete-your-servers">Server on Demand page</a>.
 
 <br>
 
@@ -284,7 +284,7 @@ The generated files remain standard geospatial formats and can also be accessed 
 
 The billing considerations described here apply specifically to on-demand conversions.
 
-Each on-demand conversion runs on a temporary cloud server provisioned for the job. The selected server is billed by the started hour, meaning even a short conversion can incur a full hour of server charges.
+On-demand conversions run on temporary cloud servers. A server is billed by the started hour until it is deleted, meaning even a short conversion can incur a full hour of server charges. See <a href="../guide/billing/">Server on Demand and Billing</a>.
 
 The price displayed in CloudBench is based on the underlying Hetzner server price plus a configured GeoHosting margin.
 
@@ -295,7 +295,7 @@ To manage conversion costs:
 - Choose the smallest server size suitable for the dataset.
 - Combine multiple raster tiles into a mosaic where appropriate.
 - Review the displayed price before confirming a conversion.
-- Remember that cancelled or failed jobs may still incur a charge for the started hour.
+- Delete servers you no longer need. Cancelled or failed jobs may still incur a charge for the time the server ran.
 
 <br>
 

@@ -275,7 +275,7 @@ CloudBench supports two conversion modes for processing geospatial datasets.
     </tr>
     <tr>
       <td>On-Demand</td>
-      <td>A temporary cloud server is provisioned for each conversion job and removed once the job finishes.</td>
+      <td>Conversion jobs run on a temporary cloud server, started when a job needs one.</td>
     </tr>
   </tbody>
 </table>
@@ -284,9 +284,9 @@ CloudBench supports two conversion modes for processing geospatial datasets.
 
 ## On-Demand Conversions
 
-CloudBench can convert supported uploads into cloud-native formats using CloudNativeGIS. When using on-demand conversion mode, each conversion job receives its own temporary processing server.
+CloudBench can convert supported uploads into cloud-native formats using CloudNativeGIS. When using on-demand conversion mode, GSH starts a temporary processing server when a conversion job needs one. One server can run more than one of your jobs. This means you do not need to maintain a dedicated processing server.
 
-GSH provisions the server for the job and removes it once processing is finished. This means you do not need to maintain a dedicated processing server for each conversion.
+When you start a conversion, you can turn on the auto-destroy option to remove the server once the work is done. Otherwise it keeps running until you delete it on the <a href="../../guide/billing/#view-and-delete-your-servers">Server on Demand page</a>.
 
 <br>
 
@@ -362,7 +362,7 @@ An on-demand conversion moves through several stages:
     </tr>
     <tr>
       <td>Deprovisioning</td>
-      <td>The temporary processing server is deleted.</td>
+      <td>The temporary processing server is deleted, if auto-destroy is on.</td>
     </tr>
     <tr>
       <td>Completed</td>
@@ -373,7 +373,7 @@ An on-demand conversion moves through several stages:
 
 <br>
 
-The temporary server is removed whether the conversion succeeds or fails. If a job fails, it records an error and does not publish incomplete output files.
+If a job fails, it records an error and does not publish incomplete output files. Check the <a href="../../guide/billing/#view-and-delete-your-servers">Server on Demand page</a> and delete any server that is still running.
 
 <br>
 
@@ -381,7 +381,7 @@ The temporary server is removed whether the conversion succeeds or fails. If a j
 
 On-demand conversions use temporary cloud servers that are billed by the started hour. This means that even a conversion that takes only a few minutes may incur a full hour of server charges.
 
-The price displayed in CloudBench is based on the underlying Hetzner server price plus a configured GeoHosting margin. The server is deleted when the job finishes, so you are not paying for an idle processing server after the conversion.
+The price displayed in CloudBench is based on the underlying Hetzner server price plus a configured GeoHosting margin. You pay until the server is deleted, so turn on auto-destroy or delete the server when you are done. See <a href="../../guide/billing/">Server on Demand and Billing</a>.
 
 <br>
 
@@ -401,7 +401,7 @@ Consider the following when selecting a server and preparing your data:
 
 You can cancel an on-demand conversion while it is still in the pending, pushing, or polling stages.  Once a job reaches the verifying or publishing stages, it can no longer be cancelled.
 
-When a job is cancelled, CloudBench stops it at the next available step, removes the temporary processing server, and marks the job as cancelled.
+When a job is cancelled, CloudBench stops it at the next available step and marks the job as cancelled. Check the Server on Demand page for a server that is still running.
 
 If a GeoPackage upload creates paired conversion jobs, cancelling one also cancels the other.
 
@@ -425,7 +425,7 @@ In **Fixed (non-demand)** mode, the vector and raster conversion jobs use separa
 <div class="alert alert-note">
   <div class="alert-icon">📝</div>
   <div class="alert-text">
-    Each on-demand conversion job uses its own temporary server. If a dataset produces multiple conversion jobs, each job is processed separately rather than sharing one server.
+    If a dataset produces multiple conversion jobs, each job is processed separately.
   </div>
 </div>
 
@@ -467,7 +467,7 @@ In **Fixed (non-demand)** mode, the vector and raster conversion jobs use separa
     </tr>
     <tr>
       <td>Conversion fails</td>
-      <td>Review the job status and error information. Failed jobs do not publish incomplete outputs, and the temporary server is removed.</td>
+      <td>Review the job status and error information. Failed jobs do not publish incomplete outputs. Check the Server on Demand page for a server that is still running.</td>
     </tr>
     <tr>
       <td>GeoPackage conversion fails in on-demand mode</td>
