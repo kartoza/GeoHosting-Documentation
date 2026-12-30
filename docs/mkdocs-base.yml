@@ -178,6 +178,8 @@ nav:
           - Guide:
             - First Log In: products/cloudbench/guide/first_login.md
             - Quickstart: products/cloudbench/guide/quickstart.md
+            - Sync Hosted Products: products/cloudbench/guide/sync.md
+            - Server on Demand and Billing: products/cloudbench/guide/billing.md
           - Manual:
             - PostgreSQL: products/cloudbench/manual/postgis.md
             - GeoServer: products/cloudbench/manual/geoserver.md

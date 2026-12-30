@@ -23,12 +23,6 @@ CloudBench also supports converting geospatial datasets into cloud-native format
 
 <br>
 
-<div class="image-with-caption">
-  <img src="./img/cloudbench-img-1.png" alt="CloudBench Logo" style="width: 85%;">
-</div>
-
-<br>
-
 ## Key Capabilities
 
 - **GeoServer Management**
@@ -197,6 +191,24 @@ Use the guides and resources below to get started:
     </div>
     <div class="card-body">
       Connect to a data source, upload a dataset, and explore CloudBench's geospatial data workflows.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      🔄 <a href="./guide/sync/">Sync Hosted Products</a>
+    </div>
+    <div class="card-body">
+      Use the sync button when a hosted product does not show up in CloudBench.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      💳 <a href="./guide/billing/">Server on Demand and Billing</a>
+    </div>
+    <div class="card-body">
+      Set up a payment method, manage your servers, and check what you will pay.
     </div>
   </div>
 

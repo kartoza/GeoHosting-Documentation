@@ -97,7 +97,7 @@ To access your instance:
 <div class="alert alert-hint">
   <div class="alert-icon">💡</div>
   <div class="alert-text">
-    If your connection does not appear in the connection tree, select the Refresh icon next to CloudBench in the left-hand menu to reload the available connections.
+    If your connection does not appear in the connection tree, click the sync button next to CloudBench in the left-hand menu. See <a href="../../guide/sync/">Sync Hosted Products to CloudBench</a>.
   </div>
 </div>
 
